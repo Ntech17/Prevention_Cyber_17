@@ -285,6 +285,13 @@
       color: #cbd5e1;
     }
     .tips-card li { margin-bottom: 7px; }
+    .tips-card {
+  background: #0f172a;
+  border: 1px solid #22c55e;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px; /* ligne ajoutée */
+}
 
     .btn-replay {
       background: #4f46e5;
@@ -296,6 +303,20 @@
       font-weight: 700;
       cursor: pointer;
     }
+    /* CADRE DE CRÉDIT (BAS DE PAGE) */
+.credit-box {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 12px 14px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+.credit-box strong {
+  color: #e2e8f0;
+  font-weight: 700;
+}
   </style>
 </head>
 <body>
@@ -455,6 +476,9 @@
           <div class="meta-line"><span class="meta-label">De : </span><span class="meta-val">${q.sender}</span></div>
           ${subjectHtml}
         </div>
+        <footer class="credit-box">
+  <strong>Crédit J.T. &amp; Ntech_GGD17</strong>
+</footer>
         <div class="msg-body">${q.bodyHtml}</div>
       `;
 
