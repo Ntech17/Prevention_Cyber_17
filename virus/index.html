@@ -354,6 +354,27 @@
       border: 1px solid #475569;
       color: #cbd5e1;
     }
+    /* CADRE DE CRÉDIT (BAS DE PAGE) */
+.credit-box {
+  max-width: 540px;
+  margin: 0 auto 28px auto;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #c7d2fe;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #475569;
+  transition: background 0.4s ease, border-color 0.4s ease, color 0.4s ease;
+}
+.credit-box strong { color: #1e1b4b; font-weight: 700; }
+
+body.revealed .credit-box {
+  background: #0f172a;
+  border-color: #334155;
+  color: #94a3b8;
+}
+body.revealed .credit-box strong { color: #e2e8f0; }
   </style>
 </head>
 <body>
@@ -443,6 +464,9 @@
       <button type="button" class="btn-action" id="btn-replay">🔄 Rejouer le scénario</button>
       <button type="button" class="btn-action secondary" id="btn-see-trap" style="display:none;">👀 Voir le piège si j'avais cliqué</button>
     </div>
+    <footer class="credit-box">
+  <strong>Crédit J.T. &amp; Ntech_GGD17</strong>
+</footer>
   </div>
 
   <script>
